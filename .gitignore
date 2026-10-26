@@ -51,4 +51,4 @@ pr_data.json
 pr_response.json
 
 fix.md
-.gitignore
+node_modules
